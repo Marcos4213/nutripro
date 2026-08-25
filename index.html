@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NutriPro — Referências de Tela</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#F7FAF8; --text:#0F1B17; --text2:#5B6B64;
+    --accent:#10B981; --accent-h:#059669; --warn:#F59E0B; --danger:#EF4444;
+    --border:#E3EAE6; --shadow:0 1px 3px rgba(15,27,23,.06);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',sans-serif;background:#EEF2F0;color:var(--text);padding:48px 24px;-webkit-font-smoothing:antialiased}
+  h1{font-family:'Space Grotesk',sans-serif;text-align:center;font-size:32px;margin-bottom:8px}
+  .sub{text-align:center;color:var(--text2);margin-bottom:48px;font-size:15px}
+  .grid{display:flex;flex-wrap:wrap;gap:32px;justify-content:center;max-width:1400px;margin:0 auto}
+  .phone{width:320px;background:var(--bg);border-radius:44px;border:10px solid #0F1B17;box-shadow:0 24px 60px rgba(15,27,23,.18);overflow:hidden;position:relative}
+  .screen{height:680px;display:flex;flex-direction:column;background:var(--bg)}
+  .statusbar{height:34px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:12px;font-weight:600;color:var(--text)}
+  .statusbar .dots{display:flex;gap:4px}
+  .statusbar .dots i{width:6px;height:6px;border-radius:50%;background:var(--text);display:block}
+  .safe{padding:8px 18px 0;flex:1;display:flex;flex-direction:column;overflow:hidden}
+  .label{font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;line-height:1.15}
+  .muted{color:var(--text2);font-size:13px}
+  .mono{font-family:'JetBrains Mono',monospace}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
+  .pill{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;padding:4px 10px;border-radius:999px}
+  .pill.g{background:rgba(16,185,129,.12);color:var(--accent-h)}
+  .pill.w{background:rgba(245,158,11,.14);color:#B45309}
+  .pill.r{background:rgba(239,68,68,.12);color:var(--danger)}
+  .btn{background:var(--accent);color:#fff;border:none;border-radius:12px;padding:13px;font-weight:600;font-size:14px;font-family:'Inter';text-align:center}
+  .tabbar{display:flex;border-top:1px solid var(--border);background:var(--bg)}
+  .tabbar div{flex:1;text-align:center;padding:9px 0;font-size:10px;color:var(--text2);font-weight:500}
+  .tabbar div.on{color:var(--accent)}
+  .tabbar div .ic{font-size:18px;display:block;margin-bottom:3px}
+  .scroll{overflow-y:auto;flex:1;padding-bottom:12px}
+  .scroll::-webkit-scrollbar{display:none}
+  .row{display:flex;align-items:center;gap:12px}
+  .ava{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#10B981,#059669);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;flex-shrink:0}
+  .stat{display:flex;flex-direction:column;gap:2px}
+  .stat b{font-family:'JetBrains Mono',monospace;font-size:24px;font-weight:700}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .timeline{position:relative;padding-left:18px}
+  .timeline::before{content:'';position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--border)}
+  .node{position:relative;margin-bottom:14px}
+  .node::before{content:'';position:absolute;left:-18px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+  .seg{display:flex;background:var(--surface);border-radius:12px;padding:4px;gap:4px;margin:6px 0 12px}
+  .seg span{flex:1;text-align:center;font-size:12px;font-weight:600;padding:7px;border-radius:9px;color:var(--text2)}
+  .seg span.on{background:var(--bg);color:var(--accent-h);box-shadow:var(--shadow)}
+  .meal{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--border);font-size:13px}
+  .meal:last-child{border:none}
+  .bar{height:8px;border-radius:999px;background:var(--surface);overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--accent);border-radius:999px}
+  .photo{width:100%;height:64px;border-radius:12px;background:linear-gradient(135deg,#DDF3EA,#BBEAD6);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--accent-h);font-weight:600}
+  .tag{font-size:11px;font-weight:600;color:var(--text2)}
+  .hr{height:1px;background:var(--border);margin:12px 0}
+  .mini{font-size:11px;color:var(--text2)}
+  .toprow{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .chip{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:600;color:var(--text2)}
+  .gtitle{font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;margin-bottom:10px}
+</style>
+</head>
+<body>
+<h1>NutriPro</h1>
+<div class="sub">Referências de tela — design system premium para nutricionistas · confiança · autoridade · desejo</div>
+<div class="grid">
+
+  <!-- 1. DASHBOARD -->
+  <div class="phone">
+    <div class="screen">
+      <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="safe">
+        <div class="toprow"><div><div class="muted">Bom dia</div><div class="label">Dra. Helena</div></div><div class="ava">H</div></div>
+        <div class="grid2" style="margin-bottom:14px">
+          <div class="card stat"><span class="mini">Em acompanhamento</span><b>42</b><span class="pill g">● ativos</span></div>
+          <div class="card stat"><span class="mini">Retornos hoje</span><b>5</b><span class="pill w">● 2 atrasados</span></div>
+        </div>
+        <div class="card stat" style="margin-bottom:14px"><span class="mini">Faturamento · mês</span><b class="mono">R$ 18.4k</b><div class="bar" style="margin-top:6px"><i style="width:76%"></i></div></div>
+        <div class="gtitle">Próximos retornos</div>
+        <div class="scroll">
+          <div class="card row" style="margin-bottom:8px"><div class="ava">M</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Marina Costa</div><div class="mini">14:00 · avaliação mensal</div></div><span class="pill g">● hoje</span></div>
+          <div class="card row" style="margin-bottom:8px"><div class="ava">R</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Rafael Lima</div><div class="mini">16:30 · novo plano</div></div><span class="pill w">● 14:00</span></div>
+          <div class="gtitle" style="margin-top:6px">Sem retorno há 14+ dias</div>
+          <div class="card row" style="margin-bottom:8px;border-color:rgba(239,68,68,.3)"><div class="ava" style="background:linear-gradient(135deg,#EF4444,#B91C1C)">J</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Juliana Reis</div><div class="mini">último contato 21 dias</div></div><span class="pill r">● reengajar</span></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div class="on"><span class="ic">▦</span>Painel</div><div><span class="ic">☰</span>Pacientes</div><div><span class="ic">◧</span>Planos</div><div><span class="ic">◷</span>Consultas</div><div><span class="ic">$</span>Financeiro</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. PACIENTES -->
+  <div class="phone">
+    <div class="screen">
+      <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="safe">
+        <div class="toprow"><div class="label">Pacientes</div><div class="chip">+ Novo</div></div>
+        <div class="card" style="padding:10px 14px;margin-bottom:12px;display:flex;align-items:center;gap:8px"><span style="color:var(--text2)">⌕</span><span class="muted" style="font-size:13px">Buscar nome ou objetivo…</span></div>
+        <div class="seg"><span class="on">Todos</span><span>Ativos</span><span>Retorno</span><span>Risco</span></div>
+        <div class="scroll">
+          <div class="card row" style="margin-bottom:8px"><div class="ava">M</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Marina Costa</div><div class="mini">Perda de gordura · 68kg</div></div><span class="pill g">● ativo</span></div>
+          <div class="card row" style="margin-bottom:8px"><div class="ava">R</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Rafael Lima</div><div class="mini">Hipertrofia · 81kg</div></div><span class="pill g">● ativo</span></div>
+          <div class="card row" style="margin-bottom:8px"><div class="ava">B</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Bianca Alves</div><div class="mini">Gestação · 64kg</div></div><span class="pill w">● retorno</span></div>
+          <div class="card row" style="margin-bottom:8px;border-color:rgba(239,68,68,.3)"><div class="ava" style="background:linear-gradient(135deg,#EF4444,#B91C1C)">J</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Juliana Reis</div><div class="mini">Emagrecimento · 72kg</div></div><span class="pill r">● 21d</span></div>
+          <div class="card row" style="margin-bottom:8px"><div class="ava">C</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Carlos Mendes</div><div class="mini">Colesterol · 88kg</div></div><span class="pill g">● ativo</span></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div><span class="ic">▦</span>Painel</div><div class="on"><span class="ic">☰</span>Pacientes</div><div><span class="ic">◧</span>Planos</div><div><span class="ic">◷</span>Consultas</div><div><span class="ic">$</span>Financeiro</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. DETALHE / TIMELINE -->
+  <div class="phone">
+    <div class="screen">
+      <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="safe">
+        <div class="toprow"><span style="font-size:20px;color:var(--text2)">‹</span><div class="label" style="font-size:18px">Marina Costa</div></div>
+        <div class="row" style="margin-bottom:12px"><div class="ava">M</div><div style="flex:1"><div style="font-weight:600;font-size:14px">29 anos · Objetivo: perda de gordura</div><div class="mini">Início 12/03 · 4 meses</div></div></div>
+        <div class="grid2" style="margin-bottom:12px"><div class="card stat"><span class="mini">Peso</span><b class="mono">68.2</b><span class="tag">kg ▼1.4</span></div><div class="card stat"><span class="mini">% Gordura</span><b class="mono">29</b><span class="tag">% ▼3</span></div></div>
+        <div class="seg"><span class="on">Timeline</span><span>Evolução</span><span>Planos</span></div>
+        <div class="scroll">
+          <div class="timeline">
+            <div class="node"><div class="card" style="padding:10px 12px"><div class="row" style="justify-content:space-between"><b style="font-size:13px">Consulta mensal</b><span class="mini mono">hoje</span></div><div class="mini">Avaliação + ajuste de plano</div></div></div>
+            <div class="node"><div class="card" style="padding:10px 12px"><div class="row" style="justify-content:space-between"><b style="font-size:13px">Foto de progresso</b><span class="mini mono">05/08</span></div><div class="photo" style="margin-top:8px">frontal · perfil</div></div></div>
+            <div class="node"><div class="card" style="padding:10px 12px"><div class="row" style="justify-content:space-between"><b style="font-size:13px">Registro de peso</b><span class="mini mono">01/08</span></div><div class="mini">69.6kg · ▼0.8 desde Julho</div></div></div>
+            <div class="node"><div class="card" style="padding:10px 12px"><div class="row" style="justify-content:space-between"><b style="font-size:13px">Plano atualizado</b><span class="mini mono">28/07</span></div><div class="mini">Plano C · 1.800 kcal</div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div><span class="ic">▦</span>Painel</div><div><span class="ic">☰</span>Pacientes</div><div><span class="ic">◧</span>Planos</div><div><span class="ic">◷</span>Consultas</div><div><span class="ic">$</span>Financeiro</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. PLANO ALIMENTAR -->
+  <div class="phone">
+    <div class="screen">
+      <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="safe">
+        <div class="toprow"><span style="font-size:20px;color:var(--text2)">‹</span><div class="label" style="font-size:18px">Plano alimentar</div></div>
+        <div class="card row" style="margin-bottom:12px"><div style="flex:1"><div style="font-weight:600;font-size:13px">Marina Costa</div><div class="mini">Plano C · 1.800 kcal/dia</div></div><div class="chip">Editar</div></div>
+        <div class="scroll">
+          <div class="gtitle" style="font-size:15px">Café da manhã</div>
+          <div class="card" style="margin-bottom:12px"><div class="meal"><span>Ovos mexidos + pão integral</span><span class="mini mono">320</span></div><div class="meal"><span>Café com leite desnatado</span><span class="mini mono">60</span></div></div>
+          <div class="gtitle" style="font-size:15px">Almoço</div>
+          <div class="card" style="margin-bottom:12px"><div class="meal"><span>Frango grelhado + arroz</span><span class="mini mono">450</span></div><div class="meal"><span>Salada de folhas</span><span class="mini mono">90</span></div></div>
+          <div class="gtitle" style="font-size:15px">Lanche</div>
+          <div class="card" style="margin-bottom:12px"><div class="meal"><span>Iogurte + castanhas</span><span class="mini mono">210</span></div></div>
+          <div class="gtitle" style="font-size:15px">Jantar</div>
+          <div class="card" style="margin-bottom:12px"><div class="meal"><span>Peixe + legumes no vapor</span><span class="mini mono">380</span></div></div>
+          <div class="card row" style="background:rgba(16,185,129,.08);border-color:transparent"><div style="flex:1;font-weight:600;font-size:13px;color:var(--accent-h)">Total diário</div><b class="mono" style="color:var(--accent-h)">1.510 kcal</b></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div><span class="ic">▦</span>Painel</div><div><span class="ic">☰</span>Pacientes</div><div class="on"><span class="ic">◧</span>Planos</div><div><span class="ic">◷</span>Consultas</div><div><span class="ic">$</span>Financeiro</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. EVOLUÇÃO -->
+  <div class="phone">
+    <div class="screen">
+      <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="safe">
+        <div class="toprow"><span style="font-size:20px;color:var(--text2)">‹</span><div class="label" style="font-size:18px">Evolução</div></div>
+        <div class="card" style="margin-bottom:12px"><div class="row" style="justify-content:space-between"><div class="stat"><span class="mini">Peso (kg)</span><b class="mono">68.2</b></div><div class="stat" style="text-align:right"><span class="mini">% Gordura</span><b class="mono">29</b></div></div><div class="bar" style="margin-top:10px"><i style="width:64%"></i></div><div class="mini" style="margin-top:6px;color:var(--accent-h)">▼ 4.1kg em 4 meses</div></div>
+        <div class="gtitle">Fotos de progresso</div>
+        <div class="grid2 scroll" style="margin-bottom:12px">
+          <div class="photo">05/08 · frontal</div><div class="photo">05/08 · perfil</div>
+          <div class="photo">01/07 · frontal</div><div class="photo">01/07 · perfil</div>
+        </div>
+        <div class="gtitle">Medidas (cm)</div>
+        <div class="scroll">
+          <div class="card" style="margin-bottom:8px"><div class="meal"><span>Cintura</span><span class="mini mono">72 ▼6</span></div></div>
+          <div class="card" style="margin-bottom:8px"><div class="meal"><span>Quadril</span><span class="mini mono">98 ▼2</span></div></div>
+          <div class="card" style="margin-bottom:8px"><div class="meal"><span>Braço</span><span class="mini mono">31 ▼1</span></div></div>
+        </div>
+      </div>
+      <div style="padding:10px 18px"><div class="btn">+ Registrar evolução</div></div>
+      <div class="tabbar">
+        <div><span class="ic">▦</span>Painel</div><div><span class="ic">☰</span>Pacientes</div><div><span class="ic">◧</span>Planos</div><div><span class="ic">◷</span>Consultas</div><div><span class="ic">$</span>Financeiro</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. FINANCEIRO -->
+  <div class="phone">
+    <div class="screen">
+      <div class="statusbar"><span>9:41</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="safe">
+        <div class="toprow"><div class="label">Financeiro</div><div class="chip">Agosto</div></div>
+        <div class="card stat" style="margin-bottom:12px"><span class="mini">Receita do mês</span><b class="mono">R$ 18.4k</b><div class="bar" style="margin-top:6px"><i style="width:82%"></i></div></div>
+        <div class="grid2" style="margin-bottom:14px">
+          <div class="card stat"><span class="mini">Avulsas</span><b class="mono">R$ 3.2k</b></div>
+          <div class="card stat"><span class="mini">Pacotes</span><b class="mono">R$ 15.2k</b></div>
+        </div>
+        <div class="gtitle">Recentes</div>
+        <div class="scroll">
+          <div class="card row" style="margin-bottom:8px"><div class="ava" style="background:var(--surface);color:var(--accent-h)">⤓</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Pacote mensal · Marina</div><div class="mini">Hoje · PIX</div></div><b class="mono" style="color:var(--accent-h)">+R$480</b></div>
+          <div class="card row" style="margin-bottom:8px"><div class="ava" style="background:var(--surface);color:var(--accent-h)">⤓</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Avulsa · Rafael</div><div class="mini">Ontem · Cartão</div></div><b class="mono" style="color:var(--accent-h)">+R$120</b></div>
+          <div class="card row" style="margin-bottom:8px"><div class="ava" style="background:var(--surface);color:var(--accent-h)">⤓</div><div style="flex:1"><div style="font-weight:600;font-size:13px">Pacote · Carlos</div><div class="mini">22/08 · Boleto</div></div><b class="mono" style="color:var(--accent-h)">+R$450</b></div>
+        </div>
+      </div>
+      <div class="tabbar">
+        <div><span class="ic">▦</span>Painel</div><div><span class="ic">☰</span>Pacientes</div><div><span class="ic">◧</span>Planos</div><div><span class="ic">◷</span>Consultas</div><div class="on"><span class="ic">$</span>Financeiro</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
